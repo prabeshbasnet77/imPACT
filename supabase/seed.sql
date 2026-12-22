@@ -11,9 +11,9 @@ ON CONFLICT (slug) DO NOTHING;
 
 -- Creators (5 featured creators)
 INSERT INTO public.creators (name, slug, bio, short_tagline, is_featured, is_published, sort_order) VALUES
-  ('MR JUNIOR', 'mr-junior', 'Nepali gaming creator and entertainer bringing high-energy gameplay, community streams, and engaging collaborations.', 'Gaming & Entertainment', TRUE, TRUE, 1),
-  ('KEEMA', 'keema', 'Interactive livestreamer and humour creator known for candid Just Chatting sessions and sharp comedic timing.', 'Just Chatting & Humour', TRUE, TRUE, 2),
-  ('JHAPALISH', 'jhapalish', 'IRL and entertainment creator capturing authentic local stories, challenges, and community-driven experiences.', 'IRL & Entertainment', TRUE, TRUE, 3),
+  ('JHAPALISH', 'jhapalish', 'IRL and entertainment creator capturing authentic local stories, challenges, and community-driven experiences.', 'IRL & Entertainment', TRUE, TRUE, 1),
+  ('MR JUNIOR', 'mr-junior', 'Nepali gaming creator and entertainer bringing high-energy gameplay, community streams, and engaging collaborations.', 'Gaming & Entertainment', TRUE, TRUE, 2),
+  ('KEEMA', 'keema', 'Interactive livestreamer and humour creator known for candid Just Chatting sessions and sharp comedic timing.', 'Just Chatting & Humour', TRUE, TRUE, 3),
   ('ACETV69', 'acetv69', 'Comedy and entertainment creator delivering relatable sketches, reaction formats, and collaborative digital content.', 'Humour & Entertainment', TRUE, TRUE, 4),
   ('YOSHIGG', 'yoshigg', 'Dedicated gaming creator focused on competitive titles, livestreams, and building an active gaming community.', 'Gaming', TRUE, TRUE, 5)
 ON CONFLICT (slug) DO NOTHING;

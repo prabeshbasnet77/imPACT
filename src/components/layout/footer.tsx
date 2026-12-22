@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { Mail, Phone, MapPin, Instagram, Youtube, Globe } from "lucide-react";
+import { Mail, Phone, MapPin, Globe } from "lucide-react";
 import { ImpactLogo } from "@/components/brand/impact-logo";
+import { SocialIcon } from "@/components/creators/social-icon";
 import type { WebsiteSettingsMap } from "@/types/database";
 
 interface FooterProps {
@@ -33,7 +34,7 @@ export function Footer({ settings }: FooterProps) {
                   aria-label="imPACT Instagram"
                   className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white hover:bg-[#1746E8] transition-colors"
                 >
-                  <Instagram className="h-4 w-4" />
+                  <SocialIcon platform="instagram" className="h-4 w-4" />
                 </a>
               )}
               {settings.socials.youtube && (
@@ -44,7 +45,7 @@ export function Footer({ settings }: FooterProps) {
                   aria-label="imPACT YouTube"
                   className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white hover:bg-[#1746E8] transition-colors"
                 >
-                  <Youtube className="h-4 w-4" />
+                  <SocialIcon platform="youtube" className="h-4 w-4" />
                 </a>
               )}
               {settings.socials.tiktok && (

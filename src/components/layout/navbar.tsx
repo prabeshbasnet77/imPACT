@@ -30,10 +30,6 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  useEffect(() => {
-    setMobileOpen(false);
-  }, [pathname]);
-
   return (
     <header
       className={cn(
@@ -111,6 +107,7 @@ export function Navbar() {
                   <Link
                     key={item.href}
                     href={item.href}
+                    onClick={() => setMobileOpen(false)}
                     className={cn(
                       "px-4 py-3 rounded-xl text-base font-medium transition-colors",
                       isActive
@@ -125,6 +122,7 @@ export function Navbar() {
               <div className="pt-4 mt-2 border-t border-[#17243B]/10">
                 <Link
                   href="/contact"
+                  onClick={() => setMobileOpen(false)}
                   className={cn(
                     buttonVariants({ variant: "primary", size: "lg" }),
                     "w-full justify-center"
