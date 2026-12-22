@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --impact-blue: #1746E8;
+  --impact-navy: #07152F;
+  --impact-cyan: #58D8FF;
+  --impact-ice: #EEF4FF;
+  --impact-white: #FFFFFF;
+  --impact-text: #17243B;
+}
+
+@theme inline {
+  --color-impact-blue: var(--impact-blue);
+  --color-impact-navy: var(--impact-navy);
+  --color-impact-cyan: var(--impact-cyan);
+  --color-impact-ice: var(--impact-ice);
+  --color-impact-white: var(--impact-white);
+  --color-impact-text: var(--impact-text);
+
+  --font-heading: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--impact-white);
+  color: var(--impact-text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.025em;
+}
